@@ -1,0 +1,57 @@
+---
+// Standalone contact page for the visiting-card QR code: https://valency.in/sivaram
+// Intentionally does NOT use the site Layout, Header or Footer. Do not rename this route.
+Astro.response.headers.set('X-Robots-Tag', 'noindex');
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sivaram | Director, Valency</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style is:global>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;background:#14213F;color:#fff;font-family:Inter,system-ui,sans-serif;line-height:normal;display:flex;justify-content:center;padding:48px 20px 32px}
+main{width:100%;max-width:400px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.mark{width:84px;height:auto}
+.brand{margin:18px 0 0;font-family:"Cormorant Garamond",Georgia,serif;font-size:30px;letter-spacing:8px;margin-right:-8px}
+.rule{width:56px;height:2px;background:#C9A24B;margin:26px 0}
+h1{margin:0;font-family:"Cormorant Garamond",Georgia,serif;font-size:44px;font-weight:600;letter-spacing:3px;line-height:1.1}
+.role{margin:10px 0 0;font-size:14px;letter-spacing:4px;text-transform:uppercase;color:#D9BC78;font-weight:500}
+.co{margin:10px 0 0;font-size:15px;color:#C9D1E0}
+.actions{width:100%;display:flex;flex-direction:column;gap:12px;margin-top:32px}
+a.btn{display:flex;align-items:center;justify-content:center;min-height:54px;padding:0 20px;border-radius:8px;font-size:17px;font-weight:600;text-decoration:none;border:1.5px solid #5A6788;color:#fff}
+a.btn:hover,a.btn:focus-visible{border-color:#C9A24B}
+a.btn.primary{background:#C9A24B;border-color:#C9A24B;color:#14213F}
+a.btn.primary:hover,a.btn.primary:focus-visible{background:#D9BC78;border-color:#D9BC78}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+address{margin-top:36px;font-style:normal;font-size:14px;line-height:1.6;color:#C9D1E0}
+</style>
+</head>
+<body>
+<main>
+<svg class="mark" xmlns="http://www.w3.org/2000/svg" viewBox="393 414 1593 1390" role="img" aria-label="Valency"><path fill="#C9A24B" fill-rule="evenodd" d="M947 422 L937 431 L929 447 L929 461 L936 476 L947 486 L1382 722 L1399 735 L1416 754 L1427 775 L1431 796 L1427 1041 L1419 1260 L1419 1308 L1425 1324 L1433 1333 L1440 1337 L1450 1340 L1459 1340 L1474 1334 L1486 1323 L1501 1299 L1538 1232 L1576 1169 L1584 1152 L1592 1141 L1642 1052 L1650 1041 L1673 998 L1680 989 L1853 686 L1861 675 L1868 660 L1966 493 L1981 461 L1982 450 L1978 438 L1964 423 L1943 418 L966 418Z M415 423 L400 440 L397 450 L397 457 L400 468 L427 518 L483 612 L519 677 L527 688 L577 778 L588 794 L607 830 L662 922 L668 935 L679 951 L696 984 L706 998 L741 1062 L752 1078 L803 1169 L840 1230 L848 1247 L874 1289 L893 1325 L901 1336 L908 1351 L931 1388 L953 1429 L961 1440 L984 1483 L1020 1542 L1027 1557 L1038 1573 L1045 1588 L1065 1620 L1150 1770 L1163 1788 L1176 1798 L1183 1800 L1196 1800 L1207 1796 L1217 1787 L1231 1767 L1267 1701 L1290 1665 L1298 1648 L1319 1614 L1342 1571 L1350 1560 L1355 1548 L1356 1526 L1354 1519 L1325 1470 L1305 1432 L1280 1392 L1232 1306 L1222 1292 L1188 1230 L1176 1212 L1128 1126 L1117 1110 L1081 1044 L1058 1008 L1034 963 L997 902 L962 838 L937 798 L901 732 L877 694 L858 658 L817 590 L736 447 L725 432 L717 424 L711 421 L692 418 L434 418Z"/></svg>
+<p class="brand">VALENCY</p>
+<div class="rule"></div>
+<h1>Sivaram</h1>
+<p class="role">Director</p>
+<p class="co">Valency Contech Private Limited</p>
+<div class="actions">
+<a class="btn primary" href="/sivaram/sivaram.vcf" download="Sivaram-Valency.vcf">Save contact</a>
+<div class="row">
+<a class="btn" href="tel:+918056552854">Call</a>
+<a class="btn" href="https://wa.me/918056552854">WhatsApp</a>
+</div>
+<a class="btn" href="mailto:sivaram@valency.in">Email</a>
+<a class="btn" href="https://www.valency.in">Visit valency.in</a>
+<!-- Brochure: when the PDF is online, move the next line out of this comment and set its link.
+<a class="btn" href="https://www.valency.in/brochure.pdf">Download brochure</a>
+-->
+</div>
+<address>392-A, Ramalingam Layout, Puliakulam Road<br>Coimbatore 641045, Tamil Nadu</address>
+</main>
+</body>
+</html>
