@@ -1,5 +1,6 @@
 ---
-import logoLarge from '../assets/logo_large.png';
+import logoMark from '../assets/logo-mark.png';
+import logoWordmark from '../assets/logo-wordmark.png';
 
 const modules = [
 	{ name: 'Labour Attendance Management', href: '/products/labour-attendance' },
@@ -12,27 +13,28 @@ const modules = [
 ];
 ---
 
-<header id="main-header" class="flex justify-center w-full sticky top-2 z-50 transition-transform duration-400 ease-out">
-	<div class="mx-auto md:mx-4 sm:w-[50%]">
-		<div class="flex items-center justify-between h-11 md:h-16 bg-black/50 backdrop-blur-md rounded-full px-6 border border-white/10">
+<header id="main-header" class="w-full sticky top-0 z-50 bg-white border-b border-slate-200 shadow-[0_4px_16px_rgba(20,33,63,0.06)]">
+	<div class="w-full">
+		<div class="container mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16 md:h-20">
 			<!-- Left: Logo/Home -->
 			<div class="flex-shrink-0">
-				<a href="/" class="flex items-center hover:opacity-80 transition-opacity">
-					<img src={logoLarge.src} alt="Valency Logo" class="h-full max-h-11 md:max-h-16 w-auto" />
+				<a href="/" class="flex items-center gap-2.5 md:gap-3 shrink-0 hover:opacity-80 transition-opacity" aria-label="Valency home">
+					<img src={logoMark.src} width={logoMark.width} height={logoMark.height} alt="" class="h-10 md:h-12 w-auto" />
+					<img src={logoWordmark.src} width={logoWordmark.width} height={logoWordmark.height} alt="Valency" class="h-5 md:h-6 w-auto" />
 				</a>
 			</div>
 
 			<!-- Center: Navigation Menu -->
 			<nav class="hidden md:flex items-center space-x-8 flex-1 justify-center">
-				<a href="/" class="text-white hover:text-gray-300 transition-colors font-medium">
+				<a href="/" class="text-slate-700 hover:text-[#0E578E] transition-colors font-medium">
 					Home
 				</a>
-				<a href="/how-it-works" class="text-white hover:text-gray-300 transition-colors font-medium">
+				<a href="/how-it-works" class="text-slate-700 hover:text-[#0E578E] transition-colors font-medium">
 					How It Works
 				</a>
 				<!-- Products with module dropdown -->
 				<div class="relative group">
-					<a href="/products" class="text-white hover:text-gray-300 transition-colors font-medium inline-flex items-center gap-1.5">
+					<a href="/products" class="text-slate-700 hover:text-[#0E578E] transition-colors font-medium inline-flex items-center gap-1.5">
 						Products
 						<svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
 							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19 9l-7 7-7-7"></path>
@@ -41,19 +43,19 @@ const modules = [
 
 					<!-- Dropdown (pt-6 acts as an invisible bridge so hover survives the gap) -->
 					<div class="absolute left-1/2 -translate-x-1/2 top-full pt-6 w-[320px] z-50 opacity-0 invisible translate-y-1 transition-all duration-200 group-hover:opacity-100 group-hover:visible group-hover:translate-y-0 group-focus-within:opacity-100 group-focus-within:visible group-focus-within:translate-y-0">
-						<div class="bg-black/80 backdrop-blur-md border border-white/10 rounded-2xl p-2 shadow-2xl">
+						<div class="bg-white border border-slate-200 rounded-2xl p-2 shadow-xl">
 							{modules.map((module) => (
 								<a
 									href={module.href}
-									class="block px-3 py-2.5 rounded-xl text-white/85 hover:text-white hover:bg-white/10 transition-colors text-sm leading-snug"
+									class="block px-3 py-2.5 rounded-xl text-slate-700 hover:text-[#0E578E] hover:bg-slate-100 transition-colors text-sm leading-snug"
 								>
 									{module.name}
 								</a>
 							))}
-							<div class="mt-2 pt-2 border-t border-white/10">
+							<div class="mt-2 pt-2 border-t border-slate-200">
 								<a
 									href="/products"
-									class="flex items-center justify-between px-3 py-2.5 rounded-xl text-white font-semibold hover:bg-white/10 transition-colors text-sm"
+									class="flex items-center justify-between px-3 py-2.5 rounded-xl text-[#0E578E] font-semibold hover:bg-slate-100 transition-colors text-sm"
 								>
 									View All Products
 									<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
@@ -64,7 +66,7 @@ const modules = [
 						</div>
 					</div>
 				</div>
-				<a href="/about" class="text-white hover:text-gray-300 transition-colors font-medium">
+				<a href="/about" class="text-slate-700 hover:text-[#0E578E] transition-colors font-medium">
 					About Us
 				</a>
 			</nav>
@@ -72,18 +74,18 @@ const modules = [
 			<!-- Right: Book a Demo Button and Mobile Menu Toggle -->
 			<div class="flex items-center gap-3">
 				<!-- Desktop Demo Button -->
-				<a href="/about#request-demo" class="hidden md:inline-block bg-white text-black font-semibold px-4 py-1 pb-[6px] transition-colors shadow-sm hover:shadow-md rounded-3xl">
+				<a href="/about#request-demo" class="hidden md:inline-block bg-[#0E578E] text-white font-semibold px-5 py-1.5 pb-[7px] transition-colors hover:bg-[#0A4675] rounded-3xl">
 					Demo
 				</a>
 				<!-- Desktop Login Button -->
-				<a href="https://app.valency.in/login" class="hidden md:inline-block border border-white/50 text-white font-semibold px-4 py-1 pb-[6px] transition-colors hover:bg-white/10 rounded-3xl">
+				<a href="https://app.valency.in/login" class="hidden md:inline-block border border-[#0E578E]/40 text-[#0E578E] font-semibold px-5 py-1.5 pb-[7px] transition-colors hover:bg-[#0E578E]/5 rounded-3xl">
 					Login
 				</a>
 				
 				<!-- Mobile Menu Toggle Button -->
 				<button 
 					id="mobile-menu-toggle"
-					class="md:hidden text-white p-2 focus:outline-none focus:ring-2 focus:ring-white/50 rounded"
+					class="md:hidden text-[#0E578E] p-2 focus:outline-none focus:ring-2 focus:ring-[#0E578E]/40 rounded"
 					aria-label="Toggle menu"
 				>
 					<svg id="menu-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -106,15 +108,18 @@ const modules = [
 	<!-- Mobile Menu Drawer -->
 	<div 
 		id="mobile-menu-drawer"
-		class="fixed inset-y-0 right-0 w-full sm:w-80 bg-black z-[9999] transform translate-x-full transition-transform duration-300 ease-in-out md:hidden shadow-2xl overflow-y-auto"
+		class="fixed inset-y-0 right-0 w-full sm:w-80 bg-white z-[9999] transform translate-x-full transition-transform duration-300 ease-in-out md:hidden shadow-2xl overflow-y-auto"
 	>
 		<div class="flex flex-col h-full min-h-screen">
 			<!-- Drawer Header -->
-			<div class="flex items-center justify-between p-4 border-b border-white/20 sticky top-0 bg-black z-10">
-				<span class="text-white font-bold text-lg">Menu</span>
+			<div class="flex items-center justify-between p-4 border-b border-slate-200 sticky top-0 bg-white z-10">
+				<a href="/" class="flex items-center gap-2.5 md:gap-3 shrink-0 hover:opacity-80 transition-opacity" aria-label="Valency home">
+					<img src={logoMark.src} width={logoMark.width} height={logoMark.height} alt="" class="h-10 md:h-12 w-auto" />
+					<img src={logoWordmark.src} width={logoWordmark.width} height={logoWordmark.height} alt="Valency" class="h-5 md:h-6 w-auto" />
+				</a>
 				<button 
 					id="mobile-menu-close"
-					class="text-white p-2 focus:outline-none focus:ring-2 focus:ring-white/50 rounded"
+					class="text-[#0E578E] p-2 focus:outline-none focus:ring-2 focus:ring-[#0E578E]/40 rounded"
 					aria-label="Close menu"
 				>
 					<svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -127,22 +132,22 @@ const modules = [
 			<nav class="flex-1 p-4 space-y-4">
 				<a 
 					href="/" 
-					class="block text-white hover:text-gray-300 transition-colors font-medium py-3 border-b border-white/10 mobile-menu-link"
+					class="block text-[#0E578E] hover:text-[#C9A24B] transition-colors font-medium py-3 border-b border-slate-200 mobile-menu-link"
 				>
 					Home
 				</a>
 				<a
 					href="/how-it-works"
-					class="block text-white hover:text-gray-300 transition-colors font-medium py-3 border-b border-white/10 mobile-menu-link"
+					class="block text-[#0E578E] hover:text-[#C9A24B] transition-colors font-medium py-3 border-b border-slate-200 mobile-menu-link"
 				>
 					How It Works
 				</a>
 				<!-- Products with expandable module list -->
-				<div class="border-b border-white/10">
+				<div class="border-b border-slate-200">
 					<button
 						id="mobile-products-toggle"
 						type="button"
-						class="w-full flex items-center justify-between text-white hover:text-gray-300 transition-colors font-medium py-3 focus:outline-none"
+						class="w-full flex items-center justify-between text-[#0E578E] hover:text-[#C9A24B] transition-colors font-medium py-3 focus:outline-none"
 						aria-expanded="false"
 						aria-controls="mobile-products-submenu"
 					>
@@ -155,14 +160,14 @@ const modules = [
 						{modules.map((module) => (
 							<a
 								href={module.href}
-								class="block pl-3 pr-2 py-2.5 rounded-lg text-white/80 hover:text-white hover:bg-white/10 transition-colors text-sm leading-snug mobile-menu-link"
+								class="block pl-3 pr-2 py-2.5 rounded-lg text-slate-700 hover:text-[#0E578E] hover:bg-slate-100 transition-colors text-sm leading-snug mobile-menu-link"
 							>
 								{module.name}
 							</a>
 						))}
 						<a
 							href="/products"
-							class="flex items-center gap-3 pl-3 pr-2 py-2.5 rounded-lg text-white font-semibold hover:bg-white/10 transition-colors text-sm mobile-menu-link"
+							class="flex items-center gap-3 pl-3 pr-2 py-2.5 rounded-lg text-[#0E578E] font-semibold hover:bg-slate-100 transition-colors text-sm mobile-menu-link"
 						>
 							View All Products
 						</a>
@@ -170,19 +175,19 @@ const modules = [
 				</div>
 				<a
 					href="/about"
-					class="block text-white hover:text-gray-300 transition-colors font-medium py-3 border-b border-white/10 mobile-menu-link"
+					class="block text-[#0E578E] hover:text-[#C9A24B] transition-colors font-medium py-3 border-b border-slate-200 mobile-menu-link"
 				>
 					About Us
 				</a>
 				<a
 					href="/about#request-demo"
-					class="block bg-white text-black font-semibold px-6 py-3 rounded-3xl text-center transition-colors shadow-sm hover:shadow-md mobile-menu-link mt-6"
+					class="block bg-[#0E578E] text-white font-semibold px-6 py-3 rounded-3xl text-center transition-colors hover:bg-[#0A4675] mobile-menu-link mt-6"
 				>
 					Book a Demo
 				</a>
 				<a
 					href="https://app.valency.in/login"
-					class="block border border-white/50 text-white font-semibold px-6 py-3 rounded-3xl text-center transition-colors hover:bg-white/10 mobile-menu-link mt-3"
+					class="block border border-[#0E578E]/40 text-[#0E578E] font-semibold px-6 py-3 rounded-3xl text-center transition-colors hover:bg-[#0E578E]/5 mobile-menu-link mt-3"
 				>
 					Login
 				</a>
@@ -302,5 +307,4 @@ const modules = [
 <style>
 	header {
 		transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
-	}
-</style>
+	}</style>
